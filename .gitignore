@@ -1,0 +1,5 @@
+# Cloned third-party projects kept locally as reference, not part of the site.
+# These contain their own .git dirs, so tracking them created broken submodule
+# gitlinks that failed the Pages build (git exit 128, no .gitmodules entry).
+downtown-cookie-land/3D-Maze-Game/
+downtown-cookie-land/pythonProject3/html5-rpg/
