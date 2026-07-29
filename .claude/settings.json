@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(xattr -px com.dropbox.placeholder /Users/keniiyoshi/Dropbox/keniiyoshi.github.io/explorables/package-lock.json)"
+    ]
+  }
+}
